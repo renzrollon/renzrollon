@@ -16,7 +16,7 @@ spec → [Checkpoint](https://github.com/renzrollon/checkpoint) (you read it on 
 ## Recent releases
 
 <!-- releases:start -->
-- [interlock v1.22.0](https://github.com/renzrollon/interlock/releases/tag/v1.22.0) · 2026-11-27
+- [interlock v1.23.0](https://github.com/renzrollon/interlock/releases/tag/v1.23.0) · 2026-12-02
 - [shippable-skills v0.2.2](https://github.com/renzrollon/shippable-skills/releases/tag/v0.2.2) · 2026-11-25
 <!-- releases:end -->
 
